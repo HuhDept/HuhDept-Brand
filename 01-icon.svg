@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254"><rect x="20" y="20" width="1214" height="1214" rx="298" fill="#c392fa"/><g transform="translate(-127.81999999999994 101.39999999999998) scale(1.46 1.46)" >
+<title id="name">HuhDept — confused CRT mascot</title>
+<defs>
+ <linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#d5a5fc"/><stop offset="1" stop-color="#dfbaff"/></linearGradient>
+ <linearGradient id="citrus" x2="1" y2=".3"><stop stop-color="#ff7800"/><stop offset="1" stop-color="#ff7000"/></linearGradient>
+</defs>
+<g fill="#fceed8" stroke="#010101" stroke-linejoin="round" stroke-linecap="round">
+ <g id="base" stroke="none">
+  <path fill="#010101" d="M244 571H751V604Q751 640 715 640H699V660Q699 689 668 689L338 690Q304 690 304 659V642H276Q244 642 244 611Z"/>
+  <path d="M264 578H731V606Q731 619 716 619L614 620C607 620 607 628 614 629L673 634Q679 634 679 641V658Q679 669 668 669L337 671Q325 671 325 658V645Q325 637 332 637L382 631C388 631 388 623 382 623L278 624Q264 624 264 611Z"/>
+ </g>
+ <g id="headset" fill="url(#citrus)">
+  <path stroke="none" fill="#010101" d="M238 317C201 188 343 62 516 62C631 62 720 105 742 179L683 185C646 154 584 147 523 147C408 147 314 218 320 284Z"/>
+  <path stroke="none" d="M259 301C228 194 365 85 513 85C609 85 686 119 715 170L673 166C634 138 578 127 523 127C395 127 303 201 300 276Z"/>
+  <path stroke-width="20" d="M776 253C904 267 911 486 789 486Z"/>
+  <path stroke-width="10" fill="none" d="M791 276C843 309 864 426 810 472"/>
+ </g>
+ <path id="rear" stroke-width="20" d="M248 290C164 307 150 390 160 485C172 609 201 602 342 583L403 556L359 337L260 315Z"/>
+ <path id="vents" fill="none" stroke-width="13" d="M195 402L227 394 M195 429L230 420 M197 455L236 445 M200 481L243 472 M205 508L249 497 M211 535L256 524"/>
+ <path id="side" stroke-width="16" d="M421 178Q315 188 312 287C313 368 320 499 330 550Q335 592 372 587L457 583Z"/>
+ <path id="case" stroke-width="18" d="M424 178Q581 164 730 182C769 186 780 200 788 239Q813 394 808 519Q808 586 757 585Q589 582 419 584C385 584 382 564 378 529Q365 380 368 271C369 218 376 183 424 178Z"/>
+ <path id="screen" fill="url(#glass)" stroke-width="18" d="M451 238Q582 225 713 237Q740 239 744 264Q760 372 761 479Q761 506 735 506L459 508Q430 508 428 483Q416 373 418 270Q418 240 451 238Z"/>
+ <g id="face" fill="#fef0dc" stroke-width="16">
+  <circle cx="511" cy="337" r="72"/>
+  <ellipse cx="675" cy="365" rx="59" ry="36" transform="rotate(-4 675 365)" stroke-width="15"/>
+  <path fill="none" stroke-width="17" d="M555 471L590 435L621 467L654 433L685 468"/>
+ </g>
+ <g fill="#010101" stroke="none">
+  <circle cx="498.5" cy="333.5" r="16.7"/><circle cx="703" cy="363" r="15"/>
+  <circle cx="661" cy="546.5" r="11.8"/><circle cx="700.5" cy="546.5" r="11.8"/><circle cx="739.5" cy="546.5" r="11.8"/>
+ </g>
+ <g id="earcup" fill="url(#citrus)">
+  <path stroke-width="16" d="M275 294C332 251 402 300 402 385C402 449 362 488 321 488C273 488 240 437 240 378Q240 320 275 294Z"/>
+  <ellipse cx="305.5" cy="384" rx="62.5" ry="97" transform="rotate(-2 305.5 384)" stroke-width="10" fill="#010101"/>
+  <ellipse cx="305.5" cy="384" rx="57.5" ry="90.7" stroke="none" transform="rotate(-2 305.5 384)"/>
+  <path fill="none" stroke="white" stroke-width="10" d="M269 338Q279 313 302 308"/>
+  <path stroke="white" stroke-width="12" d="M264 356L262 364"/>
+ </g>
+ <g id="reaction" stroke-width="4" fill="#010101" transform="translate(80 -14) scale(.85)">
+  <path d="M748 120L777 51C793 14 850 39 824 79L782 140C769 161 737 149 748 120Z"/>
+  <path d="M801 144L862 87C888 62 932 100 896 132L824 175C804 186 784 162 801 144Z"/>
+  <path d="M836 185L903 156C935 146 952 196 918 205L848 222C821 228 815 193 836 185Z"/>
+ </g>
+</g></g></svg>

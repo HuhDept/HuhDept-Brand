@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="336" viewBox="342 378 760 336">
+  <defs>
+    <g id="control">
+      <rect width="36" height="36" fill="#fff9ee" />
+      <path d="M0 36H36V0L31 5V31H5Z" fill="#584466" />
+      <rect x="5" y="5" width="26" height="26" fill="#f3e5d6" />
+    </g>
+    <g id="window">
+      <rect x="9" y="10" width="372" height="212" fill="#48235e" opacity=".8" />
+      <rect width="372" height="212" fill="#0c0812" />
+      <rect x="8" y="8" width="356" height="196" fill="#fff0db" />
+      <path fill="#d9bfae" d="M8 204H364V64L358 70V198H14Z" />
+      <rect x="8" y="8" width="356" height="48" fill="currentColor" />
+      <path d="M8 56V8H364L360 12H12V52Z" fill="white" opacity=".55" />
+      <path d="M8 56H364V64H8Z" />
+      <use xlink:href="#control" x="238" y="14" />
+      <use xlink:href="#control" x="280" y="14" />
+      <use xlink:href="#control" x="322" y="14" />
+      <path d="M246 40H264M289 23H306V40H289Z M331 23L348 40M348 23L331 40" fill="none" stroke="#120f17" stroke-width="5" />
+    </g>
+    <g id="spark">
+      <path d="M-1 -5H1V-3H2V-2H3V-1H5V1H3V2H2V3H1V5H-1V3H-2V2H-3V1H-5V-1H-3V-2H-2V-3H-1Z" />
+      <path fill="white" d="M-1 -3H1V-1H3V1H1V3H-1V1H-3V-1H-1Z" />
+    </g>
+    <path id="angle" d="M4 0H6V2H5V3H4V4H3V5H2V6H3V7H4V8H5V9H6V11H4V10H3V9H2V8H1V7H0V4H1V3H2V2H3V1H4Z" />
+  </defs>
+  <g id="desktop" fill="#0c0812">
+    <use xlink:href="#spark" transform="translate(410 482) scale(9)" />
+    <use xlink:href="#spark" transform="translate(470 582) scale(5)" />
+    <g transform="translate(700 406)" color="#ac8bdb">
+      <use xlink:href="#window" />
+      <path fill="#ffb452" stroke="#181022" stroke-width="4" d="M23 45V19H36L42 25H57V45Z" />
+      <path fill="#ffdc8a" stroke="#181022" stroke-width="4" d="M23 45L28 29H61L56 45Z" />
+      <path d="M42 88H324M42 112H276M42 136H308" stroke="#c6a9cc" stroke-width="10" />
+    </g>
+    <g transform="translate(548 464)" color="#9350ed">
+      <use xlink:href="#window" />
+      <path d="M22 18H58V46H22Z" />
+      <path d="M29 25L36 32L29 39M40 39H51" fill="none" stroke="#fff9ea" stroke-width="4" />
+      <g id="code" transform="translate(94 90) scale(8)">
+        <use xlink:href="#angle" />
+        <use xlink:href="#angle" transform="translate(23 0) scale(-1 1)" />
+        <path d="M13 0H15V2H14V4H13V6H12V8H11V10H10V12H8V10H9V8H10V6H11V4H12V2H13Z" />
+      </g>
+    </g>
+    <g id="pointer" transform="translate(966 547) scale(8)">
+      <path d="M0 0H2V1H3V2H4V3H5V4H6V5H7V6H8V7H9V8H10V9H11V11H8V12H9V14H10V17H7V16H6V14H5V12H4V13H3V14H2V15H0Z" />
+      <path fill="white" d="M1 2H2V3H3V4H4V5H5V6H6V7H7V8H8V9H9V10H6V11H7V13H8V15H9V16H7V14H6V12H5V10H4V11H3V12H2V13H1Z" />
+    </g>
+  </g>
+</svg>

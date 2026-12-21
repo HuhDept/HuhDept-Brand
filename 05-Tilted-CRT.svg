@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="900" viewBox="1260 0 1010 900">
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#e6c6ff" />
+      <stop offset="1" stop-color="#dab6ff" />
+    </linearGradient>
+    <g id="control">
+      <rect width="36" height="36" fill="#fff9ee" />
+      <path d="M0 36H36V0L31 5V31H5Z" fill="#584466" />
+      <rect x="5" y="5" width="26" height="26" fill="#f3e5d6" />
+    </g>
+  </defs>
+  <g id="mascot" stroke="#060407" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" fill="#fff0db">
+    <path id="surprise" d="M1407 151L1340 134 M1436 107L1388 57 M1477 87V34" fill="none" stroke-width="30" />
+    <g id="stand" stroke="none">
+      <path fill="#060407" d="M1420 661L2075 548L2087 626Q2092 666 2042 675L2019 679L2027 732Q2034 769 1999 775L1500 863Q1462 870 1455 831Z" />
+      <path d="M1442 672L2058 570L2065 625Q2069 647 2043 653L1919 678Q1906 681 1916 684L1996 684L2005 732Q2009 751 1995 754L1496 842Q1479 845 1476 826Z" />
+    </g>
+    <path id="back" d="M1510 291L1400 335Q1272 367 1316 537L1336 635Q1350 722 1452 698L1572 677Z" />
+    <path id="vents" fill="none" stroke-width="16" d="M1341 480l39 -10 M1348 511l43 -11 M1357 542l46 -12 M1365 572l49 -13 M1374 603l52 -14 M1383 634l55 -15" />
+    <path id="case-side" d="M1590 190C1448 224 1458 261 1520 640Q1528 719 1632 681L1758 642Z" />
+    <g id="headphones" fill="#ff8000">
+      <path d="M1415 359C1404 91 1853 -105 2041 166L1971 167C1801 1 1489 180 1462 342Z" />
+      <path d="M2005 177C2210 118 2263 411 2111 472Z" />
+      <path fill="none" stroke-width="11" d="M2051 191C2148 215 2201 402 2119 451" />
+    </g>
+    <path id="bezel" stroke-width="22" d="M1551 210Q1770 129 1966 122C2025 114 2047 141 2068 206Q2113 349 2148 512Q2164 580 2092 598L1643 681Q1596 693 1582 628L1499 298Q1487 239 1551 210Z" />
+    <path id="display" stroke-width="21" fill="url(#glass)" d="M1602 263Q1759 206 1945 187Q1989 181 2002 231Q2040 345 2068 466Q2078 507 2031 512L1668 587Q1627 591 1619 547L1569 310Q1558 268 1602 263Z" />
+    <g id="expression">
+      <circle cx="1706" cy="371" r="87" stroke-width="17" fill="#fff9f0" />
+      <ellipse cx="1916" cy="360" rx="76" ry="43" transform="rotate(-16 1916 360)" stroke-width="16" fill="#fff9f0" />
+      <g fill="#060407" stroke="none">
+        <circle cx="1684" cy="364" r="19" />
+        <circle cx="1953" cy="355" r="16" />
+      </g>
+      <path d="M1772 513L1808 478L1852 500L1891 447L1948 479" fill="none" stroke-width="22" />
+    </g>
+    <g id="buttons" stroke="none" fill="#060407">
+      <circle cx="1968" cy="574" r="13" />
+      <circle cx="2014" cy="566" r="13" />
+      <circle cx="2060" cy="558" r="13" />
+    </g>
+    <g id="earcup" fill="#ff8000">
+      <path stroke-width="17" d="M1443 331C1558 275 1652 543 1519 575Q1494 582 1470 574Z" />
+      <ellipse cx="1471" cy="458" rx="70" ry="122" transform="rotate(-10 1469 452)" stroke-width="14" />
+      <path d="M1425 400Q1436 372 1465 362 M1424 420L1423 430" fill="none" stroke="white" stroke-width="11" />
+    </g>
+  </g>
+</svg>
